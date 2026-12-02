@@ -11,3 +11,5 @@ MeasurementRankAudit determines which quantities are fixed by a set of published
 The fictional fixtures contain two readings of 10. Interpreting the second reading as a difference determines both quantities. Interpreting it as a repeated sum leaves the individual quantities ambiguous while still determining their sum.
 
 Install `requirements-dev.txt`, then run `python -m pytest tests -q` and `genvm-lint check contracts/MeasurementRankAudit.py`.
+
+[Submission](SUBMISSION.md) · [StudioNet proofs](LIVE_PROOFS.md)

@@ -1,0 +1,235 @@
+{
+  "network": "StudioNet",
+  "source_commit": "e4dc61d1893d8f1bd1b41bce0f51819bb464aec2",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0xCCe4fD88f4CdB6B9AFFDa6Da81eA725523Cbca60",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xf40a68148f6051e19fa0faf5e938f5a658e24c9a0d0df974b8171fde8aa31d0e",
+      "receipt": {
+        "hash": "0xf40a68148f6051e19fa0faf5e938f5a658e24c9a0d0df974b8171fde8aa31d0e",
+        "address": "0x25A83Aa09804E85d8797b14beE126cA359571416",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "difference",
+      "signer": "0xCCe4fD88f4CdB6B9AFFDa6Da81eA725523Cbca60",
+      "nonce": "0x1",
+      "functionName": "index_report",
+      "args": [
+        "Al1ranger/measurement-rank-audit/e4dc61d1893d8f1bd1b41bce0f51819bb464aec2/fixtures/difference.json",
+        "c368ef9bfc7b43a54f3ce06437955ba46f165533b06b35dd0e1c7874d5f17d17"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x55aea7ba78e15d07c59e8313af203c6a4ea7a9339fd932625f0259308537f391",
+      "receipt": {
+        "hash": "0x55aea7ba78e15d07c59e8313af203c6a4ea7a9339fd932625f0259308537f391",
+        "address": "0x25A83Aa09804E85d8797b14beE126cA359571416",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "duplicate-sum",
+      "signer": "0xCCe4fD88f4CdB6B9AFFDa6Da81eA725523Cbca60",
+      "nonce": "0x2",
+      "functionName": "index_report",
+      "args": [
+        "Al1ranger/measurement-rank-audit/e4dc61d1893d8f1bd1b41bce0f51819bb464aec2/fixtures/duplicate-sum.json",
+        "3af67ae8195234ac307cd9f95bc3401a56ae369b008aa6ff5521d8baa5d5a900"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xb76b7e28939c86426d45c42b9d3c175a6a9e2cab9a61519ae58a211dd7b3cf6c",
+      "receipt": {
+        "hash": "0xb76b7e28939c86426d45c42b9d3c175a6a9e2cab9a61519ae58a211dd7b3cf6c",
+        "address": "0x25A83Aa09804E85d8797b14beE126cA359571416",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "reports": {
+    "difference": {
+      "record": {
+        "analysis": {
+          "nullspace": [],
+          "particular": [
+            [
+              10,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "rank": 2,
+          "status": "UNIQUE"
+        },
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "quantities": [
+          "EAST",
+          "WEST"
+        ],
+        "readings": [
+          {
+            "definition": "This reading is the sum of EAST and WEST.",
+            "value": 10
+          },
+          {
+            "definition": "This reading is EAST minus WEST.",
+            "value": 10
+          }
+        ],
+        "sha256": "c368ef9bfc7b43a54f3ce06437955ba46f165533b06b35dd0e1c7874d5f17d17",
+        "text": "{\n  \"quantities\": [\"EAST\", \"WEST\"],\n  \"readings\": [\n    {\"value\": 10, \"definition\": \"This reading is the sum of EAST and WEST.\"},\n    {\"value\": 10, \"definition\": \"This reading is EAST minus WEST.\"}\n  ]\n}\n",
+        "url": "https://raw.githubusercontent.com/Al1ranger/measurement-rank-audit/e4dc61d1893d8f1bd1b41bce0f51819bb464aec2/fixtures/difference.json"
+      },
+      "queries": {
+        "sum": {
+          "status": "IDENTIFIABLE",
+          "value": [
+            10,
+            1
+          ]
+        },
+        "east": {
+          "status": "IDENTIFIABLE",
+          "value": [
+            10,
+            1
+          ]
+        }
+      }
+    },
+    "duplicate-sum": {
+      "record": {
+        "analysis": {
+          "nullspace": [
+            [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ],
+          "particular": [
+            [
+              10,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "rank": 1,
+          "status": "AMBIGUOUS"
+        },
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "quantities": [
+          "EAST",
+          "WEST"
+        ],
+        "readings": [
+          {
+            "definition": "This reading is the sum of EAST and WEST.",
+            "value": 10
+          },
+          {
+            "definition": "The proposed difference reading was canceled. This reading is the sum of EAST and WEST again.",
+            "value": 10
+          }
+        ],
+        "sha256": "3af67ae8195234ac307cd9f95bc3401a56ae369b008aa6ff5521d8baa5d5a900",
+        "text": "{\n  \"quantities\": [\"EAST\", \"WEST\"],\n  \"readings\": [\n    {\"value\": 10, \"definition\": \"This reading is the sum of EAST and WEST.\"},\n    {\"value\": 10, \"definition\": \"The proposed difference reading was canceled. This reading is the sum of EAST and WEST again.\"}\n  ]\n}\n",
+        "url": "https://raw.githubusercontent.com/Al1ranger/measurement-rank-audit/e4dc61d1893d8f1bd1b41bce0f51819bb464aec2/fixtures/duplicate-sum.json"
+      },
+      "queries": {
+        "sum": {
+          "status": "IDENTIFIABLE",
+          "value": [
+            10,
+            1
+          ]
+        },
+        "east": {
+          "change": [
+            -1,
+            1
+          ],
+          "direction": [
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "UNIDENTIFIABLE"
+        }
+      }
+    }
+  },
+  "test_faucets": [
+    {
+      "address": "0xCCe4fD88f4CdB6B9AFFDa6Da81eA725523Cbca60",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x25A83Aa09804E85d8797b14beE126cA359571416",
+  "source": {
+    "address": "0x25A83Aa09804E85d8797b14beE126cA359571416",
+    "source_match": true,
+    "sha256": "8147abb987ed01409f50b63d5dc5742724a28695a15f70e06ad76b795a19e5b7"
+  },
+  "verified": true
+}
