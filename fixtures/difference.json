@@ -1,0 +1,7 @@
+{
+  "quantities": ["EAST", "WEST"],
+  "readings": [
+    {"value": 10, "definition": "This reading is the sum of EAST and WEST."},
+    {"value": 10, "definition": "This reading is EAST minus WEST."}
+  ]
+}
